@@ -1,0 +1,27 @@
+.navbar ul  {
+    display: flex;
+    align-items: center;
+    /* flex-direction: row; */
+    background-color: blue;
+
+   
+    
+}
+.navbar ul li{
+    list-style-type: none;
+}
+.items {
+    margin:20px;
+    cursor: pointer;
+}
+.Container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top:80px;
+    
+}
+.Container button {
+    margin:20px;
+    cursor:pointer;
+}

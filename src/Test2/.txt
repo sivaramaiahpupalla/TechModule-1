@@ -1,0 +1,84 @@
+import React from 'react'
+import {BrowserRouter,Routes,Route} from 'react-router-dom';
+import InputField from './Test2/InputField';
+import Header from './Test2/Header';
+import Dashboard from './Test2/Dashboard';
+import Estimatepage from './Test2/Estimatepage';
+import Communicationspage from './Test2/Communicationspage';
+import FileRoompage from './Test2/FileRoompage';
+import Customerspage from './Test2/Customerspage';
+import './Test2/Test2.css'
+import Compo from './Test2/Compo';
+const App = () => {
+  return (
+    <>
+    <BrowserRouter>
+      <Header /> 
+
+    <Routes>
+      
+       <Route path='/HomePage' element={<Header />} /> 
+      <Route path='/inputField' element={<InputField />} />
+      <Route path='/Dashboard'  element={<Dashboard />} />
+      <Route path= '/WorkOrderpage' element={<Compo />} />
+      <Route path='/Estimatespage'  element={<Estimatepage />} />
+      <Route path='/Communicationspage' element={<Communicationspage />} />
+      <Route path='/FileRoompage' element={<FileRoompage />} />
+      <Route path='/Customerspage' element={<Customerspage />} />
+    </Routes>
+    </BrowserRouter>
+    </>
+  )
+}
+
+export default App
+
+
+
+// import React from 'react'
+// import Todolist from './todotask/Todolist'
+
+
+// const App = () => {
+//   return (
+//     <div>
+//       <Todolist />
+//     </div>
+//   )
+// }
+
+// export default App
+
+
+
+
+      
+
+
+      let carddata = {
+  name: props.name,
+  id: props.id,
+  customer: props.Customer?.name,
+  date: props.Technician?.scheduled || '',
+};
+
+// Retrieve existing carddata from sessionStorage, or initialize as empty array if not present
+let cardsdata = sessionStorage.getItem('carddata');
+let parsedCardData = cardsdata ? JSON.parse(cardsdata) : [];
+
+// Add the new carddata to the array
+parsedCardData.push(carddata);
+
+// Save the updated array back to sessionStorage
+sessionStorage.setItem('carddata', JSON.stringify(parsedCardData));
+
+// Optionally, update storecarddata if you want to use it for local state management
+setStorecarddata(parsedCardData);  // If storecarddata should reflect the updated card list
+
+console.log("Carddata from sessionStorage:", parsedCardData);
+console.log("Carddata in state:", storecarddata);
+
+// Navigate to the desired page
+navigate('/FileRoompage');
+
+ 

@@ -1,0 +1,271 @@
+.header{
+  
+  min-height: 11vh;
+  width:100%;
+  background-color: #7474b3;
+  display: flex;
+  justify-content: space-between;
+  align-items: center; 
+  font-size:medium;
+  font-family: sans-serif;
+  color: white;
+  position: Fixed;
+  top: 0;
+
+}
+.Profile-btn{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.header li{
+  display: inline;
+  margin: 0 10px;
+  list-style: none;
+  cursor: pointer;
+}
+
+.righthead {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-right: 20px;
+}
+.card {
+  background: #fff;
+  border-radius: 10px;
+  border:1px solid blueviolet;
+  box-shadow: 0 2px 8px rgba(122, 35, 35, 0.08);
+  padding: 10px;
+  margin: 16px auto;
+  color:blue;
+  cursor: pointer;
+  font-family: arial,sans-serif;
+  margin-left:250px;
+  max-width: auto;
+  display: flex;
+  flex-direction: row;
+  transition: box-shadow 0.2s;
+}
+
+.card:hover {
+  box-shadow: 0 4px 16px rgba(105, 15, 15, 0.15);
+}
+.sidebar {
+ 
+  width: 200px;
+  height: 100vh;
+  position: fixed;
+  margin-top:50px;
+  color:#2b2bb4;
+  top: 80px;
+  left: 5px;
+  background-color: #d1bcbc;
+  padding-top: 20px;
+  margin-right: 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding-left:10px;
+ 
+}
+.card-Design {
+   text-decoration: none;
+}
+.items {
+    display: inline;
+    margin:0 10px;
+}
+.btns-list {
+    margin-left:180px;
+    margin-top: -10px;
+    
+
+}
+.btn {
+    margin:15px;
+    border-radius: 10px;
+    background-color: #4caf50;
+    cursor:pointer;
+}
+.undertxt {
+   display: flex;
+   flex-direction: row;
+   justify-content: space-between;
+
+}
+.sidebar input {
+    margin:20px;
+    margin-left:5px;
+}
+
+.workorder-top{ 
+   min-height: 11.5vh;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.createworkorder {
+  width: 100%;
+  display: flex;
+  margin-top: 11.2vh;
+  justify-content: space-between;
+  padding: 10px 0px;
+  background-color: turquoise;
+  
+  
+  height: 30px;
+  align-items: center;
+  
+}
+.createworkorder button {
+  margin-right: 20px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.createworkorder h3 {
+  margin-left: 20px;
+  color: blue
+}
+.workdata {
+  margin-left:-20px;
+  background-color: #f5f5f5;
+  margin-right:10px;
+  margin-top:-10px;
+}
+
+body {
+  margin:0px;
+  padding: 0px;
+}
+.CustomerPage{
+  margin-top: 15px;
+    position: relative;
+    top: 76px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.CustomerPage li{
+  list-style: none;
+  font-size: large;
+  color: blue;
+  margin: 10px;
+  cursor: pointer;
+}
+.AddNote {
+  display:block;
+}
+.Loginpage {
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    flex-direction: Column;
+    background-color: #d1bcbc;
+    margin-top: 200px;
+    width: 411px;
+    margin-left: 429px;
+    height: 248px;
+    border-radius: 23px;
+}
+.Loginpage label {
+    margin: 10px;
+    font-size: large;
+    color: blue;  
+    font-weight: 500;
+}
+.Loginpage input {
+    height: 25px;
+    border-radius: 5px;
+    border: 1px solid blue;
+    margin-bottom: 10px;
+}
+.Loginpage button {
+    width: 80px;
+    height: 30px;
+    border-radius: 15px;
+    background-color: #2b2bb4;
+    color: #4caf50;
+    cursor: pointer;
+    border: solid springgreen 1px;
+    margin-left: 40px;
+}
+.Customerbtn {
+    margin-top: 83px;
+    position: sticky;
+    top: 80px;
+    margin-left: 1200px;
+    background-color: #2b2bb4;
+    color: #4caf50;
+    cursor: pointer;
+    height: 30px;
+    border-radius: 15px;
+    border: solid springgreen 1px
+}
+.CreateCustomerInput {
+ display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    flex-direction: column;
+    background-color: cyan;
+    width: 200px;
+    margin-left: 500px;
+}
+.Changepassword{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 168px;
+    background-color: rgb(133, 216, 209);
+    width: 340px;
+    margin-left: 434px;
+    color: darkslateblue;
+    height: 240px;
+    border-radius: 23px;
+}
+.inputfield {
+    
+    flex-direction: column;
+    align-items: center;
+}
+.inputfield label {
+    margin: 10px;
+    font-size: large;
+    color: blue;  
+    font-weight: 500;
+}
+.inputfield input {
+    height: 25px;
+    border-radius: 5px;
+    border: 1px solid blue;
+    margin-bottom: 10px;
+}
+.inputfield button {
+    width: 120px;
+    height: 30px;
+    border-radius: 15px;
+    background-color: #2b2bb4;
+    color: #4caf50;
+    cursor: pointer;
+    border: solid springgreen 1px;
+    margin-left: 118px;
+    margin-top: 15px;
+}
+.workordercount {
+    text-align: center;
+    margin-top: 128px;
+}
+.workordercount-list {
+  text-align: center;
+  margin-top: 150px;
+}

@@ -1,0 +1,12 @@
+.InputFields-page {
+    margin-left: 220px;
+    position:relative;
+    top:100px;
+    display: flex;
+    flex-direction:column;
+    width:200px;
+}
+
+.InputFields-page button {
+    margin-top:50px;
+}

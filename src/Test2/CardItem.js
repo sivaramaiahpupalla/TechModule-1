@@ -10,13 +10,8 @@ const CardItem = ({name,id,customer,date}) => {
 
 
   const handleNote = () => {
-    
-
-    setNote(true);
-
-
-
-  }
+  setNote(true);
+}
 
 
   const AdddatatofileRoom =(e)=>{
@@ -29,10 +24,7 @@ const CardItem = ({name,id,customer,date}) => {
     navigate('/FileRoompage',{state:{input}});
   }
 
-  
-  
-
-  return (
+return (
     <div className="workdata">
       <div className="card">
         <div>

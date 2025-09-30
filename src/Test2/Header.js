@@ -41,18 +41,11 @@ function Header() {
 
       {Loginmodal && (
         <div style={{
-          position: "absolute", top:'-260px', right:'-780px', height: "100vh",display: "flex", alignItems: "center", justifyContent: "center",left:'200px'
+          position:"absolute",top:'-260px',right:'-780px',height:"100vh",display:"flex",alignItems:"center",justifyContent:"center",left:'200px'
         }}>   
           <div >
-
-            
-    
-
-           
-            
-            
             <button onClick={handleSignin}>Sign In</button>
-            <Link to='/changePassword' style={{backgroundColor: 'lightblue',marginLeft: '10px'}}>changepassword</Link>
+            <Link to='/changePassword' style={{backgroundColor:'lightblue',marginLeft:'10px'}}>changepassword</Link>
             {/* <button onClick={closeModal}>Cancel</button> */}
           </div>
         </div>

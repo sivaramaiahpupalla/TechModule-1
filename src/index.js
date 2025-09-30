@@ -3,15 +3,16 @@ import ReactDOM from 'react-dom/client';
 
 import App from './App';
 import reportWebVitals from './reportWebVitals';
-// import store from './Redux/Store';
+// import store from './Reduxtodo/RTKTodo/RTKtodoStore';
 import { Provider } from 'react-redux';
-import mmmm from './todotask/todoRedux/Storetodo'
+import store from './Reduxtodo/TodoStore'
+// import mmmm from './todotask/todoRedux/Storetodo'
 
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   
-  <Provider store={mmmm}>
+  <Provider store={store}>
     <App />
     </Provider>
  

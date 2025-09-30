@@ -20,9 +20,9 @@ const Account = () => {
     </thead>
     <tbody>
          <tr>
-            <th>{data.account.balance}</th>
-            <th>{data.account.fullName}</th>
-            <th>{data.account.mobile}</th>
+            <td>{data.account.balance}</td>
+            <td>{data.account.fullName}</td>
+            <td>{data.account.mobile}</td>
         </tr>
     </tbody>
    </table>

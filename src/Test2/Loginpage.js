@@ -22,7 +22,7 @@ const Loginpage = () => {
         }
         else if((username === '121')&& (password === '121')){
             console.log("Login Sucessfully With 121");
-            navigate('/WorkOrderpage')
+            navigate('/About')
         }
         else if((username === '2054') && (password ==='2054')){
             console.log("Login Sucessfully With 2054");
